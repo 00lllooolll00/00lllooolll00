@@ -62,30 +62,30 @@ Developer_t developer = {
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C136%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C139%20hrs%2012%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-347%20hrs%2011%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-352%20hrs%2010%20mins-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-47.69%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-47.70%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
 
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     1316 commits        █████░░░░░░░░░░░░░░░░░░░░   19.91 % 
-🌆 白天                     2715 commits        ██████████░░░░░░░░░░░░░░░   41.07 % 
-🌃 傍晚                     2345 commits        █████████░░░░░░░░░░░░░░░░   35.48 % 
-🌙 晚上                     234 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
+🌞 早晨                     1332 commits        █████░░░░░░░░░░░░░░░░░░░░   20.10 % 
+🌆 白天                     2712 commits        ██████████░░░░░░░░░░░░░░░   40.92 % 
+🌃 傍晚                     2350 commits        █████████░░░░░░░░░░░░░░░░   35.46 % 
+🌙 晚上                     234 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
 ```
 📅 **星期二 时的我最有干劲** 
 
 ```text
-星期一                      875 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.24 % 
-星期二                      1273 commits        █████░░░░░░░░░░░░░░░░░░░░   19.26 % 
-星期三                      952 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.40 % 
-星期四                      1031 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.60 % 
-星期五                      845 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.78 % 
-星期六                      765 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.57 % 
-星期日                      869 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.15 % 
+星期一                      895 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
+星期二                      1273 commits        █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
+星期三                      952 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.36 % 
+星期四                      1031 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
+星期五                      845 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.75 % 
+星期六                      765 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
+星期日                      867 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.08 % 
 ```
 
 
@@ -95,47 +95,47 @@ Developer_t developer = {
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Other                    16 hrs 1 min        ████████████░░░░░░░░░░░░░   48.29 % 
-C                        10 hrs 58 mins      ████████░░░░░░░░░░░░░░░░░   33.07 % 
-Makefile                 2 hrs 42 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.14 % 
-Devicetree               1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
-Git                      1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
+C                        16 hrs 16 mins      ███████████░░░░░░░░░░░░░░   44.92 % 
+Other                    14 hrs 50 mins      ██████████░░░░░░░░░░░░░░░   40.95 % 
+Makefile                 2 hrs 3 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.69 % 
+Git                      1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.72 % 
+CMake                    1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.85 % 
 
 🔥 编辑器: 
-Helix                    31 hrs 24 mins      ████████████████████████░   94.63 % 
-Antigravity              1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
-VS Code                  14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.72 % 
+Helix                    34 hrs 27 mins      ████████████████████████░   95.08 % 
+Antigravity              1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
+VS Code                  14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
 
 🐱‍💻 项目: 
-Linux                    7 hrs 11 mins       █████░░░░░░░░░░░░░░░░░░░░   21.64 % 
-reversing_radar          6 hrs 15 mins       █████░░░░░░░░░░░░░░░░░░░░   18.84 % 
-ek_platform              4 hrs 30 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
-N1netyNine99             3 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.64 % 
-air_quality_monitor      3 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.81 % 
+reversing_radar          9 hrs 59 mins       ███████░░░░░░░░░░░░░░░░░░   27.59 % 
+Linux                    6 hrs 12 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.13 % 
+ek_platform              5 hrs 39 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
+ek_platform_test         3 hrs 53 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.74 % 
+N1netyNine99             3 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
 
 💻 操作系统: 
-Linux                    33 hrs 11 mins      █████████████████████████   100.00 % 
+Linux                    36 hrs 14 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 30 hrs 11 mins (90.96%)
+⏱ AI Coding Time: 32 hrs 15 mins (89.04%)
 
-✍️ 0 lines written by AI, 1,253 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 1,397 lines written by hand (0.0% AI-written)
 
-🔤 638,139 Input Tokens, 51,264 Output Tokens
+🔤 732,615 Input Tokens, 53,484 Output Tokens
 
-💵 $1.43 Estimated AI Cost This Week
+💵 $1.82 Estimated AI Cost This Week
 
-🧠 29 AI Sessions, 524 AI Prompts
+🧠 32 AI Sessions, 557 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 125 characters per prompt
-🔁 Iterative Prompter — average 18 prompts per session
+📝 Concise Prompter — average 98 characters per prompt
+🔁 Iterative Prompter — average 17 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -152,7 +152,7 @@ Tree-sitter Query        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 13/12/2026 14:16:30 UTC
+ Last Updated on 14/12/2026 15:18:05 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using Github Action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
