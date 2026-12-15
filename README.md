@@ -62,30 +62,30 @@ Developer_t developer = {
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C139%20hrs%2012%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C146%20hrs%2014%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-352%20hrs%2010%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-358%20hrs%2029%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-47.70%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
 
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     1332 commits        █████░░░░░░░░░░░░░░░░░░░░   20.10 % 
-🌆 白天                     2712 commits        ██████████░░░░░░░░░░░░░░░   40.92 % 
-🌃 傍晚                     2350 commits        █████████░░░░░░░░░░░░░░░░   35.46 % 
+🌞 早晨                     1333 commits        █████░░░░░░░░░░░░░░░░░░░░   20.09 % 
+🌆 白天                     2718 commits        ██████████░░░░░░░░░░░░░░░   40.96 % 
+🌃 傍晚                     2350 commits        █████████░░░░░░░░░░░░░░░░   35.42 % 
 🌙 晚上                     234 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
 ```
 📅 **星期二 时的我最有干劲** 
 
 ```text
-星期一                      895 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
-星期二                      1273 commits        █████░░░░░░░░░░░░░░░░░░░░   19.21 % 
-星期三                      952 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.36 % 
-星期四                      1031 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
-星期五                      845 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.75 % 
-星期六                      765 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.54 % 
-星期日                      867 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.08 % 
+星期一                      895 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
+星期二                      1275 commits        █████░░░░░░░░░░░░░░░░░░░░   19.22 % 
+星期三                      952 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.35 % 
+星期四                      1031 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
+星期五                      845 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.74 % 
+星期六                      765 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.53 % 
+星期日                      872 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.14 % 
 ```
 
 
@@ -95,47 +95,47 @@ Developer_t developer = {
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-C                        16 hrs 16 mins      ███████████░░░░░░░░░░░░░░   44.92 % 
-Other                    14 hrs 50 mins      ██████████░░░░░░░░░░░░░░░   40.95 % 
-Makefile                 2 hrs 3 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.69 % 
-Git                      1 hr 20 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.72 % 
-CMake                    1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.85 % 
+C                        17 hrs 7 mins       ███████████░░░░░░░░░░░░░░   43.27 % 
+Other                    15 hrs 36 mins      ██████████░░░░░░░░░░░░░░░   39.45 % 
+Makefile                 2 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.81 % 
+Git                      2 hrs 7 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
+CMake                    1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
 
 🔥 编辑器: 
-Helix                    34 hrs 27 mins      ████████████████████████░   95.08 % 
-Antigravity              1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.27 % 
-VS Code                  14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
+Helix                    37 hrs 47 mins      ████████████████████████░   95.49 % 
+Antigravity              1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
+VS Code                  14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
 
 🐱‍💻 项目: 
-reversing_radar          9 hrs 59 mins       ███████░░░░░░░░░░░░░░░░░░   27.59 % 
-Linux                    6 hrs 12 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.13 % 
-ek_platform              5 hrs 39 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
-ek_platform_test         3 hrs 53 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.74 % 
-N1netyNine99             3 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
+reversing_radar          10 hrs 3 mins       ██████░░░░░░░░░░░░░░░░░░░   25.44 % 
+Linux                    5 hrs 51 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
+ek_platform              5 hrs 44 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.53 % 
+ek_platform_test         4 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
+air_quality_monitor      3 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 % 
 
 💻 操作系统: 
-Linux                    36 hrs 14 mins      █████████████████████████   100.00 % 
+Linux                    39 hrs 34 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 32 hrs 15 mins (89.04%)
+⏱ AI Coding Time: 34 hrs 23 mins (86.9%)
 
-✍️ 0 lines written by AI, 1,397 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 1,589 lines written by hand (0.0% AI-written)
 
-🔤 732,615 Input Tokens, 53,484 Output Tokens
+🔤 738,796 Input Tokens, 59,206 Output Tokens
 
-💵 $1.82 Estimated AI Cost This Week
+💵 $1.93 Estimated AI Cost This Week
 
-🧠 32 AI Sessions, 557 AI Prompts
+🧠 32 AI Sessions, 579 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 98 characters per prompt
-🔁 Iterative Prompter — average 17 prompts per session
+📝 Concise Prompter — average 101 characters per prompt
+🔁 Iterative Prompter — average 18 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -152,7 +152,7 @@ Tree-sitter Query        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 14/12/2026 15:18:05 UTC
+ Last Updated on 15/12/2026 20:21:42 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using Github Action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
