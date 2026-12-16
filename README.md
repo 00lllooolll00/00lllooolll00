@@ -62,9 +62,9 @@ Developer_t developer = {
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C146%20hrs%2014%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C150%20hrs%2051%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-358%20hrs%2029%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-364%20hrs%2056%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-47.70%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
 
@@ -95,47 +95,47 @@ Developer_t developer = {
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-C                        17 hrs 7 mins       ███████████░░░░░░░░░░░░░░   43.27 % 
-Other                    15 hrs 36 mins      ██████████░░░░░░░░░░░░░░░   39.45 % 
-Makefile                 2 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.81 % 
-Git                      2 hrs 7 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
-CMake                    1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
+C                        18 hrs 41 mins      ████████████░░░░░░░░░░░░░   48.00 % 
+Other                    13 hrs 39 mins      █████████░░░░░░░░░░░░░░░░   35.08 % 
+Makefile                 2 hrs 23 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 % 
+Git                      2 hrs 9 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.53 % 
+CMake                    1 hr 2 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
 
 🔥 编辑器: 
-Helix                    37 hrs 47 mins      ████████████████████████░   95.49 % 
-Antigravity              1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.91 % 
-VS Code                  14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 % 
+Helix                    37 hrs 10 mins      ████████████████████████░   95.42 % 
+Antigravity              1 hr 32 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
+VS Code                  14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
 
 🐱‍💻 项目: 
-reversing_radar          10 hrs 3 mins       ██████░░░░░░░░░░░░░░░░░░░   25.44 % 
-Linux                    5 hrs 51 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.80 % 
-ek_platform              5 hrs 44 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.53 % 
-ek_platform_test         4 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
-air_quality_monitor      3 hrs 15 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.23 % 
+reversing_radar          10 hrs 25 mins      ███████░░░░░░░░░░░░░░░░░░   26.78 % 
+ek_platform              5 hrs 45 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.76 % 
+ek_platform_test         4 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.84 % 
+Learn                    3 hrs 49 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.81 % 
+gemini-desktop-linux     3 hrs 45 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.67 % 
 
 💻 操作系统: 
-Linux                    39 hrs 34 mins      █████████████████████████   100.00 % 
+Linux                    38 hrs 57 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 34 hrs 23 mins (86.9%)
+⏱ AI Coding Time: 32 hrs 31 mins (83.51%)
 
-✍️ 0 lines written by AI, 1,589 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 1,823 lines written by hand (0.0% AI-written)
 
-🔤 738,796 Input Tokens, 59,206 Output Tokens
+🔤 910,974 Input Tokens, 74,748 Output Tokens
 
-💵 $1.93 Estimated AI Cost This Week
+💵 $2.74 Estimated AI Cost This Week
 
-🧠 32 AI Sessions, 579 AI Prompts
+🧠 31 AI Sessions, 532 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 101 characters per prompt
-🔁 Iterative Prompter — average 18 prompts per session
+📝 Concise Prompter — average 99 characters per prompt
+🔁 Iterative Prompter — average 17 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -152,7 +152,7 @@ Tree-sitter Query        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 15/12/2026 20:21:42 UTC
+ Last Updated on 16/12/2026 12:26:52 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using Github Action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
