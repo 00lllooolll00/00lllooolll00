@@ -62,9 +62,9 @@ Developer_t developer = {
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C175%20hrs%2028%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C178%20hrs%2052%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-392%20hrs%2023%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-395%20hrs%2011%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/%E4%BB%8E%E3%80%8CHello%20World%E3%80%8D%E8%B5%B7%E6%88%91%E5%B7%B2%E7%BB%8F%E5%86%99%E4%BA%86-47.81%20million%20%E8%A1%8C%E4%BB%A3%E7%A0%81-blue?style=flat)
 
@@ -72,14 +72,14 @@ Developer_t developer = {
 
 ```text
 🌞 早晨                     1343 commits        █████░░░░░░░░░░░░░░░░░░░░   19.81 % 
-🌆 白天                     2768 commits        ██████████░░░░░░░░░░░░░░░   40.83 % 
+🌆 白天                     2769 commits        ██████████░░░░░░░░░░░░░░░   40.84 % 
 🌃 傍晚                     2400 commits        █████████░░░░░░░░░░░░░░░░   35.40 % 
 🌙 晚上                     268 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.95 % 
 ```
 📅 **星期二 时的我最有干劲** 
 
 ```text
-星期一                      921 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
+星期一                      922 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.60 % 
 星期二                      1286 commits        █████░░░░░░░░░░░░░░░░░░░░   18.97 % 
 星期三                      957 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
 星期四                      1055 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.56 % 
@@ -95,51 +95,51 @@ Developer_t developer = {
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-C                        12 hrs 8 mins       █████████████░░░░░░░░░░░░   51.77 % 
-Other                    9 hrs 17 mins       ██████████░░░░░░░░░░░░░░░   39.58 % 
-CMake                    1 hr 3 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.49 % 
-Git                      14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
-Makefile                 11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
+C                        10 hrs 10 mins      ████████████░░░░░░░░░░░░░   48.30 % 
+Other                    9 hrs 4 mins        ███████████░░░░░░░░░░░░░░   43.04 % 
+CMake                    58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.64 % 
+Git                      14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
+Makefile                 9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
 
 🔥 编辑器: 
-Helix                    20 hrs 39 mins      ██████████████████████░░░   88.00 % 
-Antigravity              2 hrs 48 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
+Helix                    18 hrs 50 mins      ██████████████████████░░░   89.43 % 
+Antigravity              2 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
 
 🐱‍💻 项目: 
-ek_platform              16 hrs 59 mins      ██████████████████░░░░░░░   72.43 % 
-ek_platform_test         3 hrs 20 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.25 % 
-Learn                    2 hrs 19 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.88 % 
-Linux                    14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
-NXP_Linux                11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.85 % 
+ek_platform              16 hrs 13 mins      ███████████████████░░░░░░   76.97 % 
+ek_platform_test         2 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.58 % 
+Learn                    1 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.07 % 
+Linux                    14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
+gemini-desktop-linux     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
 
 💻 操作系统: 
-Linux                    23 hrs 28 mins      █████████████████████████   100.00 % 
+Linux                    21 hrs 4 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 hrs 35 mins (66.42%)
+⏱ AI Coding Time: 14 hrs 38 mins (69.5%)
 
-✍️ 4 lines written by AI, 1,736 lines written by hand (0.23% AI-written)
+✍️ 4 lines written by AI, 1,582 lines written by hand (0.25% AI-written)
 
-🔤 58,157,662 Input Tokens, 479,174 Output Tokens
+🔤 57,449,937 Input Tokens, 386,982 Output Tokens
 
-💵 $15.88 Estimated AI Cost This Week
+💵 $12.37 Estimated AI Cost This Week
 
-🧠 424 AI Sessions, 321 AI Prompts
+🧠 419 AI Sessions, 310 AI Prompts
 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Helix                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Glimmer                  0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.23% of written lines came from AI
-📝 Concise Prompter — average 158 characters per prompt
+🧑‍💻 Mostly Hands-On — 0.25% of written lines came from AI
+📝 Concise Prompter — average 146 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🔍 Hands-On Reviewer — 99.83% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 99.8% of changed lines were hand-edited
 ```
 
 **我最常使用 C** 
@@ -155,7 +155,7 @@ Tree-sitter Query        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 28/12/2026 07:51:21 UTC
+ Last Updated on 29/12/2026 08:11:21 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using Github Action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
