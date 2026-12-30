@@ -95,51 +95,51 @@ Developer_t developer = {
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-C                        10 hrs 10 mins      ████████████░░░░░░░░░░░░░   48.30 % 
-Other                    9 hrs 4 mins        ███████████░░░░░░░░░░░░░░   43.04 % 
-CMake                    58 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.64 % 
-Git                      14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
-Makefile                 9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
+Other                    10 hrs 38 mins      █████████████░░░░░░░░░░░░   51.16 % 
+C                        8 hrs 49 mins       ███████████░░░░░░░░░░░░░░   42.45 % 
+CMake                    31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.51 % 
+Git                      14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.18 % 
+Makefile                 11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
 
 🔥 编辑器: 
-Helix                    18 hrs 50 mins      ██████████████████████░░░   89.43 % 
-Antigravity              2 hrs 13 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.57 % 
+Helix                    18 hrs 42 mins      ██████████████████████░░░   89.97 % 
+Antigravity              2 hrs 5 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.03 % 
 
 🐱‍💻 项目: 
-ek_platform              16 hrs 13 mins      ███████████████████░░░░░░   76.97 % 
-ek_platform_test         2 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.58 % 
-Learn                    1 hr 29 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.07 % 
-Linux                    14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.17 % 
-gemini-desktop-linux     10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
+ek_platform              12 hrs 57 mins      ████████████████░░░░░░░░░   62.27 % 
+Learn                    4 hrs 6 mins        █████░░░░░░░░░░░░░░░░░░░░   19.74 % 
+ek_platform_test         2 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.81 % 
+Unknown Project          33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.69 % 
+main.c                   27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
 
 💻 操作系统: 
-Linux                    21 hrs 4 mins       █████████████████████████   100.00 % 
+Linux                    20 hrs 48 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 hrs 38 mins (69.5%)
+⏱ AI Coding Time: 14 hrs 50 mins (71.37%)
 
-✍️ 4 lines written by AI, 1,582 lines written by hand (0.25% AI-written)
+✍️ 4 lines written by AI, 1,254 lines written by hand (0.32% AI-written)
 
-🔤 57,449,937 Input Tokens, 386,982 Output Tokens
+🔤 58,741,564 Input Tokens, 579,708 Output Tokens
 
-💵 $12.37 Estimated AI Cost This Week
+💵 $19.23 Estimated AI Cost This Week
 
-🧠 419 AI Sessions, 310 AI Prompts
+🧠 422 AI Sessions, 291 AI Prompts
 
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Helix                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Glimmer                  0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.25% of written lines came from AI
-📝 Concise Prompter — average 146 characters per prompt
+🧑‍💻 Mostly Hands-On — 0.32% of written lines came from AI
+📝 Concise Prompter — average 132 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🔍 Hands-On Reviewer — 99.8% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 99.77% of changed lines were hand-edited
 ```
 
 **我最常使用 C** 
@@ -155,7 +155,7 @@ Tree-sitter Query        1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/12/2026 08:11:21 UTC
+ Last Updated on 30/12/2026 07:38:25 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using Github Action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
